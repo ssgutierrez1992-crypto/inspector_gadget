@@ -1,0 +1,18 @@
+# Carpetas temporales de ejecución de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuraciones de editores de código (VS Code)
+.vscode/
+.idea/
+
+# Entornos virtuales si usas alguno
+venv/
+.venv/
+env/
+
+# Archivos de evidencia local (¡Para no subir tus reportes reales a la web!)
+*.txt
+*.rc
